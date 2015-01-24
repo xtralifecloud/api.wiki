@@ -8,7 +8,7 @@ The game itself (the one you're developing) could be the namespace, but what if 
 
 ## Private or shared?
 
-Every game has a so called _private_ domain, where nothing is shared with other games. But it’s easy to create new domains to use with our APIs to store data and access it from different games, with all the security you can expect (Access Control Lists). Use the FrontOffice Application for this at (http://account.clanofthecloud.com).
+Every game has a so called _private_ domain, where nothing is shared with other games. But it’s easy to create new domains to use with our APIs to store data and access it from different games, with all the security you can expect (Access Control Lists). Use the FrontOffice Application for this at (https://account.clanofthecloud.com).
 
 Since domains are used everywhere in our APIs, you have nothing complex to do when you decide something should be shared instead of private: just change the domain where it's stored!
 
