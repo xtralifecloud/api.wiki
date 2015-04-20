@@ -156,6 +156,7 @@ While hooks have the same signature as batches, the passed parameters depend on 
 In the following, any variable name suffixed by `_id` must be passed as a Database ID. See ObjectID in the above documentation.
 
 |Namespace|Method|Comment|
+|---------|------|-------|
 |virtualfs|read(domain, user_id, key)|Reads a key in the VFS of the user.|
 |virtualfs|write(domain, user_id, key, value)|Writes a value to the VFS of the user.|
 |virtualfs|delete(domain, user_id, key)|Deletes a key in the VFS of the user.|
@@ -172,4 +173,3 @@ In the following, any variable name suffixed by `_id` must be passed as a Databa
 |game|runBatch(domain, name, params)|Runs the batch by name and domain.|
 |game|runDelayedBatch(domain, name, params, delay)|Runs the batch later. The `delay` is in seconds.|
 |game|getPrivateDomain()|Returns the name of the private domain. It is a safe choice by default, and can be passed to most functions requiring a domain unless you need a domain.|
-
