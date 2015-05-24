@@ -15,21 +15,20 @@ function __helloworld(params, customData, mod) {
 ### client invocation 
 
 ```
-	CHJSON config;
-	config.Put("name", "helloworld");
-	CHJSON params;
-	params.Put("text", "hello");
-	CUserManager::Instance()->Batch(MakeResultHandler(this, &Handle), &config, &params);
-
+CHJSON config;
+config.Put("name", "helloworld");
+CHJSON params;
+params.Put("text", "hello");
+CUserManager::Instance()->Batch(MakeResultHandler(this, &Handle), &config, &params);
 ```
 
 ### results
 
 ```
-	{
-		"message" :  "hello world!";
-		...
-	}
+{
+"message" :  "hello world!";
+...
+}
 
 ```
 
