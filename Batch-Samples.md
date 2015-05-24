@@ -1,6 +1,5 @@
-# Hello World
-
-## simple batch, returning a string
+## Hello World
+*simple batch, returning a string*
 
 ### server side code
 
