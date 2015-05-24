@@ -7,3 +7,5 @@ This Wiki will help you understand the basic concepts you'll find the API.
 Let's start with [[Domains]], the namespace you'll put your user's data into...
 
 On servers side, the [[Batches]] help you to secure your games.
+
+Have a look to our samples batches [[Batch Samples]]
