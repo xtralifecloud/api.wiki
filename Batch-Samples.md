@@ -2,7 +2,7 @@
 
 ## simple batch, returning a string
 
-### code
+### server side code
 
 ```
 
@@ -14,7 +14,7 @@ function __helloworld(params, customData, mod) {
 
 ```
 
-### invoke
+### client invocation 
 
 ```
 	CHJSON config;
