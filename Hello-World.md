@@ -1,4 +1,3 @@
-## Hello World
 *simple batch, returning a string*
 
 ### server side code
