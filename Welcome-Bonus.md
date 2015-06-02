@@ -12,7 +12,7 @@ function __welcomebonus(params, customData, mod) {
 	var user_id = params.user_id;
 	var domain = this.game.getPrivateDomain();
     return self.tx.transaction(domain, user_id, {"bonus" : mod.common.square(10) }, "welcome bonus").spread (function (newbalance, triggered) {
-      mod.debug(JSON.stringify(newbalance));
+    	mod.debug(JSON.stringify(newbalance));
     	return { "totalbonus" : newbalance.bonus };
     });
 }

@@ -6,6 +6,8 @@ This pages aims to describe what functionality is available through hooks and th
 
 Batches represent user-defined operations executed on the server that can be triggered from the client SDK via an API call. In other words, a batch is a snippet of javascript code that runs in a sandboxed environment and has access to most of the CotC operations which could be triggered by API calls via the supplied API. In this chapter, you will learn the the basics of batches and hooks, and find an API reference.
 
+Just like any Javascript, Batches are asynchronous. They make heavy use of promises, which are a prerequisite. The exact promise library we're using is [Bluebird](https://github.com/petkaantonov/bluebird). It is strongly recommended to read the Quick Start Guide...
+
 ### Client side
 
 Batches are run from the client SDK by invoking the method `CUserManager.Batch(callback, config, params)`.
@@ -34,9 +36,13 @@ In the Backoffice, make sure to create the batch in the appropriate game/domain 
 		    return "done!";
 		}
 
-Note: batch have to be prefixed by two underscores, as opposed to hooks which use predefined names. These will be added automatically to the name inputted.
+Note: batch names have to be prefixed by two underscores, as opposed to hooks which use predefined names. These underscores will be added automatically to the name entered when creating a batch in the editor.
 
-As for the parameters passed to the javascript function, here is a description:
+The return value can be either a Javascript value, or a Bluebird Promise. In both cases, the client will receive this value in its success callback.
+
+If an exception is thrown, it will be wrapped into a HookError and returned to the client.
+
+Here is a description of the parameters of the function:
 
 * `params` contains:
 	* `user_id`: the user involved
@@ -45,18 +51,23 @@ As for the parameters passed to the javascript function, here is a description:
 * `mod` contains a reference to system modules which can be used by your code. See below for a reference.
 * `this` does reference the sandboxed API
 
+`mod` gives you access to the following:
+
 |Module|Comment|
 |---|---|
 |Q|Promise module, implemeted by [bluebird](https://github.com/petkaantonov/bluebird).|
 |_|[Underscore](http://underscorejs.org/) module.|
 |ObjectID|Usage: ObjectID(string); converts a string to an ID in the database.|
 |ObjectIDs|Usage: ObjectIds(array); converts an array of ID in the database.|
+|`isSafe`|isSafe() returns true if the current hook/batch is called by another hook/bach, but false if called by a client.|
+|common| common allows you to factor out common functions and objects in the `common` hook.|
+|debug| debug(<string>) lets you log to the batch console. This log is found below the Backoffice batch editor.|
 
-The returned data of the script will be sent back to the client, which can fetch it from the success callback.
 
 ### Sample batch
 
 This chapter demonstrates how to create a sample batch that returns the name of an user. You will pass the user ID and its profile is read and returned to the caller.
+In this case, a Promise is returned. This promise will resolve to the profile.displayName value.
 
 		function __getprofile(params, customData, mod) {
 		    "use strict;"
@@ -111,6 +122,9 @@ By calling it the same was as before, you should obtain something like that:
 		    "_error": 0,
 		    "_httpcode": 200
 		}
+
+Note that in this case, we still return a Promise, which is actually a chain of promises. A first promise will resolve to the data we want
+which is `.then`'ed with another promise, which will modify the return value. 
 
 ## Hooks
 
