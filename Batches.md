@@ -187,3 +187,9 @@ In the following, any variable name suffixed by `_id` must be passed as a Databa
 |game|runBatch(domain, name, params)|Runs the batch by name and domain.|
 |game|runDelayedBatch(domain, name, params, delay)|Runs the batch later. The `delay` is in seconds.|
 |game|getPrivateDomain()|Returns the name of the private domain. It is a safe choice by default, and can be passed to most functions requiring a domain unless you need a domain.|
+|leaderboard|score(domain, user_id, board, order, value, info, force)|Post a new score for a user.|
+|leaderboard|bestscores(domain, user_id)|Get the best scores of a user for every leaderboard.|
+|index|index(domain, indexName, objectId, properties, payload)|Index a new document.|
+|index|search(domain, indexName, q, sort=[], from=0, max=10)|Search documents by query string.|
+|index|query(domain, indexName, query, from=0, max=10)|Search documents by full-body query.|
+|index|delete(domain, indexName, objectId)|Remove a document from the index.|
