@@ -193,3 +193,7 @@ In the following, any variable name suffixed by `_id` must be passed as a Databa
 |index|search(domain, indexName, q, sort=[], from=0, max=10)|Search documents by query string.|
 |index|query(domain, indexName, query, from=0, max=10)|Search documents by full-body query.|
 |index|delete(domain, indexName, objectId)|Remove a document from the index.|
+|timer|add(domain, user_id, timerObject={expirySeconds, timerId, description, customData}, batchToRun)|Add a timer.|
+|timer|delete(domain, user_id, timerId)|Delete a timer.|
+|timer|retime(domain, user_id, timerId, expirySeconds)|Change the expiry of a timer.|
+|timer|get(domain, user_id)|Get all timers for a user.|
