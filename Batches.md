@@ -176,6 +176,7 @@ In the following, any variable name suffixed by `_id` must be passed as a Databa
 |virtualfs|delete(domain, user_id, key)|Deletes a key in the VFS of the user.|
 |virtualfs|readmulti(domain, ids, keys, fields)|Returns an array of data according to the IDs passed. `ids` is an array of `user_id`, `keys` is an array of key name, `fields` is an array containing either `relations` or `leaderboards`.|
 |user.profile|read(user_id, fields)|Reads global user information. `fields` controls which fields are included. It is an array which can contain the following values: `profile`, `games`, `links`, `registerBy` or `registerTime`.|
+|user.account|convert(user_id, network, token)|Convert an anonymous account to a facebook or googleplus account when possible.|
 |user.properties|read(domain, user_id, key)|Reads user related property named key.|
 |user.properties|write(domain, user_id, key, value)|Writes user related property named key.|
 |user.properties|delete(domain, user_id, key)|Deletes user related property named key.|
