@@ -180,6 +180,7 @@ In the following, any variable name suffixed by `_id` must be passed as a Databa
 |user.properties|read(domain, user_id, key)|Reads user related property named key.|
 |user.properties|write(domain, user_id, key, value)|Writes user related property named key.|
 |user.properties|delete(domain, user_id, key)|Deletes user related property named key.|
+|user.relations|friends(domain, user_id)|Returns the friends in the specified domain.|
 |tx|balance(domain, user_id)|Returns the user balance (values as affected by transactions).|
 |tx|transaction(domain, user_id, transaction, description)|Runs a transaction for the user. Returns an array with two values: the adjusted balance and the list of achievements triggered. Note that as with most API calls, this is a promise, so you should do something like `this.tx.transaction(...).spread(function(adjustedBalance, triggeredAchievements) { ... });`|
 |gamevfs|read(domain, key)|Reads game related key.|
@@ -190,6 +191,7 @@ In the following, any variable name suffixed by `_id` must be passed as a Databa
 |game|getPrivateDomain()|Returns the name of the private domain. It is a safe choice by default, and can be passed to most functions requiring a domain unless you need a domain.|
 |leaderboard|score(domain, user_id, board, order, value, info, force)|Post a new score for a user.|
 |leaderboard|bestscores(domain, user_id)|Get the best scores of a user for every leaderboard.|
+|leaderboard|usersscores(domain, board, users_ids)|Get the scores of a list of user ids.|
 |index|index(domain, indexName, objectId, properties, payload)|Index a new document.|
 |index|search(domain, indexName, q, sort=[], from=0, max=10)|Search documents by query string.|
 |index|query(domain, indexName, query, from=0, max=10)|Search documents by full-body query.|
