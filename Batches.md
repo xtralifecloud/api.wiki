@@ -197,3 +197,13 @@ In the following, any variable name suffixed by `_id` must be passed as a Databa
 |timer|delete(domain, user_id, timerId)|Delete a timer.|
 |timer|retime(domain, user_id, timerId, expirySeconds)|Change the expiry of a timer to `expirySeconds` since addition.|
 |timer|get(domain, user_id)|Get all timers for a user.|
+|kvstore|create(domain, user_id, key, value, acl={})|Create a new key|
+|kvstore|get(domain, user_id, key)|Gets a key.|
+|kvstore|set(domain, user_id, key, value, udate=null)|Set the value of a key.|
+|kvstore|changeACL(domain, user_id, key, acl)|Change the ACL of a key.|
+|kvstore|updateObject(domain, user_id, key, value, udate=null)|Update the object inside a key.|
+|kvstore|del(domain, user_id, key)|Delete a key.|
+|timer|get(domain, user_id)|Get all timers for a user.|
+|timer|get(domain, user_id)|Get all timers for a user.|
+|timer|get(domain, user_id)|Get all timers for a user.|
+|timer|get(domain, user_id)|Get all timers for a user.|
