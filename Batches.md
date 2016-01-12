@@ -206,7 +206,14 @@ In the following, any variable name suffixed by `_id` must be passed as a Databa
 |kvstore|changeACL(domain, user_id, key, acl)|Change the ACL of a key.|
 |kvstore|updateObject(domain, user_id, key, value, udate=null)|Update the object inside a key.|
 |kvstore|del(domain, user_id, key)|Delete a key.|
-|timer|get(domain, user_id)|Get all timers for a user.|
-|timer|get(domain, user_id)|Get all timers for a user.|
-|timer|get(domain, user_id)|Get all timers for a user.|
-|timer|get(domain, user_id)|Get all timers for a user.|
+|match|createMatch(domain, user_id, description, maxPlayers, customProperties, globalState, shoe)|Create a match|
+|match|deleteMatch(match_id, creator_gamer_id)|Delete a match|
+|match|dismissInvitation(match_id, gamer_id)|Dismiss an invitation|
+|match|drawFromShoe(match_id, gamer_id, eventOsn, lastEventId, count)|Draw an object from the shoe|
+|match|getMatch(match_id)|Get a match|
+|match|finishMatch(match_id, caller_gamer_id, eventOsn, lastEventId)|Finish a match|
+|match|inviteToMatch(match_id, caller_gamer_id, invitee_id)|Invite a player to a match|
+|match|joinMatch(match_id, gamer_id, eventOsn)|Join a user to a match|
+|match|leaveMatch(match_id, gamer_id, eventOsn)|Leave a match|
+|match|postMove(match_id, gamer_id, moveData, lastEventId, eventOsn)|Send a move to the match|
+
