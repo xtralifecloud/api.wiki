@@ -75,11 +75,11 @@ Push notifications are implemented as a special case of events. With ClanOfTheCl
 
 # Matches
 
-TODO
+The match system provides a way to offer matches within players, and for them to seek for games using various criteria. Matches represent a centralized game state stored on our servers, updated on a turn-basis by making "moves". These moves would be notified to other players, along with the ability for them to join an ongoing match. Therefore, it is suited for all sorts of turn by turn games, but not recommended for real time games such as MMORPGs, which may require a more sophisticated logic to be handled on your servers.
 
 # Products
 
-TODO
+We offer services that make it much easier to provide in-app purchases within your game on supported platforms, while maintaining a familiar and reassuring user experience. That means that the purchases are made through the AppStore on iOS or Google Play on Android for instance. The actual purchased items are securely recorded on Clan of the Cloud and can be credited to the gamer's balance using a transaction that is triggered upon verified purchase.
 
 # Batches
 
