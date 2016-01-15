@@ -187,8 +187,11 @@ In the following, any variable name suffixed by `_id` must be passed as a Databa
 |gamevfs|write(domain, key, value)|Writes game related key.|
 |gamevfs|incr(domain, key)|Atomic incrementation (+1) on key.|
 |game|runBatch(domain, name, params)|Runs the batch by name and domain.|
+|game|runBatchWithLock(domain, name, params, resource)|Runs the batch by name and domain, acquire a lock on resource(string) first.|
 |game|runDelayedBatch(domain, name, params, delay)|Runs the batch later. The `delay` is in seconds.|
 |game|getPrivateDomain()|Returns the name of the private domain. It is a safe choice by default, and can be passed to most functions requiring a domain unless you need a domain.|
+|game|sendEvent(domain, user_id, message)|.Send message to user on domain (user_id can be an array of user_ids)|
+|game|sendVolatileEvent(domain, user_id, message)|.Send volatile message (no guarantees) to user on domain (user_id can be an array of user_ids)|
 |leaderboard|score(domain, user_id, board, order, value, info, force)|Post a new score for a user.|
 |leaderboard|bestscores(domain, user_id)|Get the best scores of a user for every leaderboard.|
 |leaderboard|usersscores(domain, board, users_ids)|Get the scores of a list of user ids.|
