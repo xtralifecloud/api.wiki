@@ -195,6 +195,7 @@ In the following, any variable name suffixed by `_id` must be passed as a Databa
 |leaderboard|score(domain, user_id, board, order, value, info, force)|Post a new score for a user.|
 |leaderboard|bestscores(domain, user_id)|Get the best scores of a user for every leaderboard.|
 |leaderboard|usersscores(domain, board, users_ids)|Get the scores of a list of user ids.|
+|leaderboard|highscore(domain, domain, user_id, board, count)|Get the hishscore of a board. returns `count` results (max 100). If `user_id` is `null` returns bests scores, if not,  returns scores centered on `user_id`|
 |index|index(domain, indexName, objectId, properties, payload)|Index a new document.|
 |index|search(domain, indexName, q, sort=[], from=0, max=10)|Search documents by query string.|
 |index|query(domain, indexName, query, from=0, max=10)|Search documents by full-body query.|
@@ -219,4 +220,3 @@ In the following, any variable name suffixed by `_id` must be passed as a Databa
 |match|joinMatch(match_id, gamer_id, eventOsn)|Join a user to a match|
 |match|leaveMatch(match_id, gamer_id, eventOsn)|Leave a match|
 |match|postMove(match_id, gamer_id, moveData, lastEventId, eventOsn)|Send a move to the match|
-
