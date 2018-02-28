@@ -204,12 +204,12 @@ In the following, any variable name suffixed by `_id` must be passed as a Databa
 |timer|delete(domain, user_id, timerId)|Delete a timer.|
 |timer|retime(domain, user_id, timerId, expirySeconds)|Change the expiry of a timer to `expirySeconds` since addition.|
 |timer|get(domain, user_id)|Get all timers for a user.|
-|kvstore|create(domain, user_id, key, value, acl={})|Create a new key|
-|kvstore|get(domain, user_id, key)|Gets a key.|
-|kvstore|set(domain, user_id, key, value, udate=null)|Set the value of a key.|
-|kvstore|changeACL(domain, user_id, key, acl)|Change the ACL of a key.|
-|kvstore|updateObject(domain, user_id, key, value, udate=null)|Update the object inside a key.|
-|kvstore|del(domain, user_id, key)|Delete a key.|
+|kv|create(domain, user_id, key, value, acl={})|Create a new key|
+|kv|get(domain, user_id, key)|Gets a key.|
+|kv|set(domain, user_id, key, value, udate=null)|Set the value of a key.|
+|kv|changeACL(domain, user_id, key, acl)|Change the ACL of a key.|
+|kv|updateObject(domain, user_id, key, value, udate=null)|Update the object inside a key.|
+|kv|del(domain, user_id, key)|Delete a key.|
 |match|createMatch(domain, user_id, description, maxPlayers, customProperties, globalState, shoe)|Create a match|
 |match|deleteMatch(match_id, creator_gamer_id)|Delete a match|
 |match|dismissInvitation(match_id, gamer_id)|Dismiss an invitation|
