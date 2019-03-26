@@ -181,6 +181,7 @@ In the following, any variable name suffixed by `_id` must be passed as a Databa
 |user.properties|write(domain, user_id, key, value)|Writes user related property named key.|
 |user.properties|delete(domain, user_id, key)|Deletes user related property named key.|
 |user.relations|friends(domain, user_id)|Returns the friends in the specified domain.|
+|user.relations|setFriendStatus(domain, user_id, friend_id, status, osn)|Sets the status between two gamers as friends (`status == "add"`) or blacklisted (`status == "blacklist"`), or forget any status (`status == "forget"`) in the specified domain.|
 |tx|balance(domain, user_id)|Returns the user balance (values as affected by transactions).|
 |tx|transaction(domain, user_id, transaction, description)|Runs a transaction for the user. Returns an array with two values: the adjusted balance and the list of achievements triggered. Note that as with most API calls, this is a promise, so you should do something like `this.tx.transaction(...).spread(function(adjustedBalance, triggeredAchievements) { ... });`|
 |gamevfs|read(domain, key)|Reads game related key.|
