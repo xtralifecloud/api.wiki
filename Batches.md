@@ -58,7 +58,7 @@ Here is a description of the parameters of the function:
 |Q|Promise module, implemeted by [bluebird](https://github.com/petkaantonov/bluebird).|
 |_|[Underscore](http://underscorejs.org/) module.|
 |ObjectID|Usage: ObjectID(string); converts a string to an ID in the database.|
-|ObjectIDs|Usage: ObjectIds(array); converts an array of ID in the database.|
+|ObjectIDs|Usage: ObjectIDs(array); converts an array of ID in the database.|
 |`isSafe`|isSafe() returns true if the current hook/batch is called by another hook/bach, but false if called by a client.|
 |common| common allows you to factor out common functions and objects in the `common` hook.|
 |debug| debug(<string>) lets you log to the batch console. This log is found below the Backoffice batch editor.|
