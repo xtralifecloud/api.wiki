@@ -20,7 +20,7 @@ function __welcomebonus(params, customData, mod) {
 Here, bonus is calculate to show a sample use of `mod.common`.
 `mod.common` act as a library : you can define reusable functions within a dedicated batch called 'common'. the content returned by this function will be available in all others batches and hooks.
 
-Let's try to define a square fonction :
+Let's try to define a square function :
 
 ```
 function common(mod) {
