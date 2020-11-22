@@ -1,6 +1,6 @@
 *read a game KV*
 
-assuming you have setup a game key in the BackOffice/Status/KeyValue Storage named `constest` containing `final quest`
+assuming you have setup a game key in the BackOffice/Status/KeyValue Storage named `contest` containing `final quest`
 
 ### server side code
 
